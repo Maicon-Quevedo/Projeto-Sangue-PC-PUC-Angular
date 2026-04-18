@@ -1,0 +1,88 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+
+.header-red {
+  background: linear-gradient(180deg, #e53935, #ef9a9a);
+  border-radius: 0 0 50% 50%;
+  padding: 60px 20px 80px;
+  text-align: center;
+}
+
+.header-red h1 {
+  font-size: 52px;
+  font-weight: bold;
+  color: black;
+  line-height: 1.1;
+}
+
+.form-container {
+  padding: 30px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+input {
+  background: #2c2c2c;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 16px 20px;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+.esqueceu {
+  color: #B10000;
+  text-align: right;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn-entrar {
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 18px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.divisor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.divisor hr {
+  flex: 1;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.cadastro {
+  text-align: center;
+  font-size: 14px;
+}
+
+.link-red {
+  color: #B10000;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,105 @@
+.perfil-container {
+  padding: 16px;
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cartao {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.cartao > strong {
+  font-size: 18px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.cartao-info {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.qrcode {
+  font-size: 24px;
+  letter-spacing: -2px;
+  line-height: 1.2;
+  color: #333;
+}
+
+.dados, .dados-direita {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.label {
+  font-size: 11px;
+  color: #888;
+  margin: 6px 0 0;
+}
+
+.tipo {
+  font-size: 20px;
+  color: #B10000;
+}
+
+.atualizar {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+}
+
+.atualizar strong {
+  flex: 1;
+}
+
+.icone-editar {
+  font-size: 18px;
+}
+
+.cards-row {
+  display: flex;
+  gap: 12px;
+}
+
+.card-vazio {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  min-height: 160px;
+}
+
+.card-vidas {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.coracao {
+  font-size: 32px;
+}
+
+.numero {
+  font-size: 36px;
+}
+
+.card-vidas p {
+  font-size: 13px;
+  color: #333;
+}

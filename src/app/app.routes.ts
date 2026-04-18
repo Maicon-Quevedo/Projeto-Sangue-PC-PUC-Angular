@@ -4,6 +4,7 @@ import { ExibirDoadores } from './exibir-doadores/exibir-doadores';
 import { LoginUsuario } from './login-usuario/login-usuario';
 import { BolsasSangues } from './bolsas-sangues/bolsas-sangues';
 import { DoadoresTipo } from './doadores-tipo/doadores-tipo';
+import { Perfil } from './perfil/perfil';
 
 export const routes: Routes = [
   { path: 'componente-x', component: ComponenteX },
@@ -11,5 +12,6 @@ export const routes: Routes = [
   { path: 'login-usuario', component: LoginUsuario },
   { path: 'bolsas-sangues', component: BolsasSangues },
   { path: 'doadores-tipo', component: DoadoresTipo },
+  { path: 'perfil', component: Perfil },
   { path: '', redirectTo: 'login-usuario', pathMatch: 'full' }
 ];

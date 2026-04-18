@@ -1,1 +1,21 @@
-<p>exibir-doadores works!</p>
+<div class="doadores-container">
+  <div class="filtros">
+    <button 
+      *ngFor="let f of filtros"
+      class="filtro"
+      [class.ativo]="filtroAtivo === f"
+      (click)="filtrar(f)">
+      {{ f }}
+    </button>
+  </div>
+
+  <p class="contagem">{{ doadoresFiltrados.length }} doadores encontrados</p>
+
+  <div class="doador-item" *ngFor="let doador of doadoresFiltrados">
+    <span class="tipo-sangue">{{ doador.tipo }}</span>
+    <div>
+      <strong>{{ doador.nome }}</strong>
+      <p>{{ doador.cidade }}</p>
+    </div>
+  </div>
+</div>
