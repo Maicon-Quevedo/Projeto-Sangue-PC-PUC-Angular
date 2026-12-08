@@ -10,7 +10,7 @@ Protótipo de interface de um aplicativo de **doação de sangue**, desenvolvido
 |---|---|---|
 | **Login** | `/login-usuario` | Formulário de e-mail e senha com layout do app (ainda sem autenticação) |
 | **Doadores** | `/exibir-doadores` | Lista de doadores com **filtro por tipo sanguíneo** (A+, A-, B+, B-, AB+, AB-, O+, O-) e contador de resultados |
-| **Chat** | `/componente-x` | Lista de conversas com hospitais e profissionais de saúde |
+| **Chat** | `/chat` | Lista de conversas com hospitais e profissionais de saúde |
 | **Perfil** | `/perfil` | Cartão do doador (nome, tipo sanguíneo, validade) e contador de vidas salvas |
 
 A navegação entre as telas é feita pelo menu inferior (Home, Chat, Doadores e Perfil), usando o roteador do Angular.
@@ -73,7 +73,7 @@ src/app/
 ├── footer/             # Menu de navegação inferior
 ├── login-usuario/      # Tela de login
 ├── exibir-doadores/    # Lista de doadores com filtro
-├── componente-x/       # Tela de chat
+├── chat/               # Tela de chat
 ├── perfil/             # Perfil e cartão do doador
 ├── bolsas-sangues/     # (em construção)
 ├── doadores-tipo/      # (em construção)
