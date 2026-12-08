@@ -19,4 +19,16 @@ describe('ExibirDoadores', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should list every blood type that exists in the data as a filter', () => {
+    const tipos = new Set(component.doadores.map(d => d.tipo));
+    tipos.forEach(tipo => expect(component.filtros).toContain(tipo));
+  });
+
+  it('should filter donors by blood type', () => {
+    component.filtrar('AB-');
+    expect(component.doadoresFiltrados.length).toBe(1);
+    component.filtrar('Todos');
+    expect(component.doadoresFiltrados.length).toBe(component.doadores.length);
+  });
 });
