@@ -9,7 +9,7 @@
     </button>
   </div>
 
-  <p class="contagem">{{ doadoresFiltrados.length }} doadores encontrados</p>
+  <p class="contagem">{{ doadoresFiltrados.length }} {{ doadoresFiltrados.length === 1 ? 'doador encontrado' : 'doadores encontrados' }}</p>
 
   <div class="doador-item" *ngFor="let doador of doadoresFiltrados">
     <span class="tipo-sangue">{{ doador.tipo }}</span>
